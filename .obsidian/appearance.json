@@ -2,7 +2,7 @@
   "theme": "system",
   "cssTheme": "GitHub Theme",
   "baseFontSize": 27,
-  "accentColor": "#0e00cc",
+  "accentColor": "#00c20d",
   "baseFontSizeAction": true,
   "showRibbon": false,
   "textFontFamily": "Palatino Linotype",
