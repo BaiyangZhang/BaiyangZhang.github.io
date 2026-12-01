@@ -220,172 +220,171 @@ To avoid this ambiguity, **LSPT abandons the interaction picture** altogether an
 
 ## 5. Unsqueezed Coherent States and Coleman’s Divergence
 
-Consider a real scalar field in $d+1$ spacetime dimensions ($d$ spatial dimensions) governed by a single defining Schrödinger-picture Hamiltonian $H$. Assume the classical potential $V(\phi)$ has degenerate minima of equal curvature $m^2=V^{(2)}(v_i)>0$, shifted so that one vacuum sits at $\phi=0$. Let $f(z)$ be a static planar kink (domain wall) depending only on $z\equiv x_1$ and translationally invariant along the $d-1$ transverse coordinates $\vec{x}_ {\perp}=(x_2,\ldots,x_d)$, with $f(-\infty)=0$.
+Consider a real scalar field in $d+1$ spacetime dimensions ($d$ spatial dimensions) governed by a single defining Schrödinger-picture Hamiltonian $H$. Assume the classical potential $V(\phi)$ has degenerate minima of equal curvature $m^2=V^{(2)}(v_ i)>0$, shifted so that one vacuum sits at $\phi=0$. Let $f(z)$ be a static planar kink (domain wall) depending only on $z\equiv x_ 1$ and translationally invariant along the $d-1$ transverse coordinates $\vec{x}_  {\perp}=(x_ 2,\ldots,x_ d)$, with $f(-\infty)=0$.
 
 ### 5.1 Normal Ordering in the Vacuum Sector and the Coherent Trial State
 
-Expand the Schrödinger-picture fields in plane waves of the renormalized meson mass $m$, with $\omega_ {\vec{p}}=\sqrt{\vec{p}^{\,2}+m^2}$ and ultraviolet spatial cutoff $\vert\vec{p}\vert\leq\Lambda$:
+Expand the Schrödinger-picture fields in plane waves of the renormalized meson mass $m$, with $\omega_  {\vec{p}}=\sqrt{\vec{p}^{,2}+m^2}$ and ultraviolet spatial cutoff $\vert\vec{p}\vert\leq\Lambda$:
 
-$$
-\begin{aligned}
-\phi(\vec{x}) &= \int_{\vert\vec{p}\vert\leq\Lambda}
-\frac{d^d p}{(2\pi)^d}\,
-e^{-i\vec{p}\cdot\vec{x}}
-\left(A_ {\vec{p}}^{\ddagger}
-+\frac{A_ {-\vec{p}}}{2\omega_ {\vec{p}}}\right),\\
-\pi(\vec{x}) &= i\int_{\vert\vec{p}\vert\leq\Lambda}
-\frac{d^d p}{(2\pi)^d}\,
-e^{-i\vec{p}\cdot\vec{x}}
-\left(\omega_ {\vec{p}}A_ {\vec{p}}^{\ddagger}
--\frac{A_ {-\vec{p}}}{2}\right),
-\end{aligned}
-$$
-
-where $A_ {\vec{p}}^{\ddagger}:=A_ {\vec{p}}^{\dagger}/(2\omega_ {\vec{p}})$ is the weighted adjoint and
-
-$$
-[A_ {\vec{p}},A_ {\vec{q}}^{\ddagger}]
-=(2\pi)^d\delta^{(d)}(\vec{p}-\vec{q}).
+$$  
+\begin{aligned}  
+\phi(\vec{x}) &= \int_ {\vert\vec{p}\vert\leq\Lambda}  
+\frac{d^d p}{(2\pi)^d},  
+e^{-i\vec{p}\cdot\vec{x}}  
+\left(A_  {\vec{p}}^{\ddagger}  
++\frac{A_  {-\vec{p}}}{2\omega_  {\vec{p}}}\right),\  
+\pi(\vec{x}) &= i\int_ {\vert\vec{p}\vert\leq\Lambda}  
+\frac{d^d p}{(2\pi)^d},  
+e^{-i\vec{p}\cdot\vec{x}}  
+\left(\omega_  {\vec{p}}A_  {\vec{p}}^{\ddagger}  
+-\frac{A_  {-\vec{p}}}{2}\right),  
+\end{aligned}  
 $$
 
-Let $\vert\Omega\rangle_0$ denote the tree-level vacuum in the vacuum sector, defined by
+where $A_  {\vec{p}}^{\ddagger}:=A_  {\vec{p}}^{\dagger}/(2\omega_  {\vec{p}})$ is the weighted adjoint and
 
-$$
-A_ {\vec{p}}\vert\Omega\rangle_0=0,
+$$  
+[A_  {\vec{p}},A_  {\vec{q}}^{\ddagger}]  
+=(2\pi)^d\delta^{(d)}(\vec{p}-\vec{q}).  
 $$
 
-and let $\mathcal{N}_ {a}[\mathcal{O}]:=:\mathcal{O}:_a$ denote plane-wave normal ordering at mass $m$, which places all $A_ {\vec{p}}^{\ddagger}$ to the left of all $A_ {\vec{p}}$.
+Let $\vert\Omega\rangle_ 0$ denote the tree-level vacuum in the vacuum sector, defined by
+
+$$  
+A_  {\vec{p}}\vert\Omega\rangle_ 0=0,  
+$$
+
+and let $\mathcal{N}_  {a}[\mathcal{O}]:=:\mathcal{O}:_ a$ denote plane-wave normal ordering at mass $m$, which places all $A_  {\vec{p}}^{\ddagger}$ to the left of all $A_  {\vec{p}}$.
 
 In any dimension $d$, reordering a polynomial potential $V(\phi)$ into plane-wave normal-ordered form via Wick's theorem contracts same-point pairs into the vacuum tadpole loop
 
-$$
-\begin{aligned}
-\Delta_ {d}
-&:={}_0\langle\Omega\vert
-\phi^2(\vec{x})\vert\Omega\rangle_0\\
-&=\int_{\vert\vec{p}\vert\leq\Lambda}
-\frac{d^d p}{(2\pi)^d}
-\frac{1}{2\sqrt{\vec{p}^{\,2}+m^2}}\\
-&\sim
-\begin{cases}
-\dfrac{1}{2\pi}\ln\dfrac{\Lambda}{m}, & d=1,\\[6pt]
-\dfrac{\Lambda}{4\pi}, & d=2,\\[6pt]
-\dfrac{\Lambda^2}{8\pi^2}
--\dfrac{m^2}{8\pi^2}\ln\dfrac{2\Lambda}{m},
-& d=3.
-\end{cases}
-\end{aligned}
+$$  
+\begin{aligned}  
+\Delta_  {d}  
+&:={}_ 0\langle\Omega\vert  
+\phi^2(\vec{x})\vert\Omega\rangle_ 0\\
+&=\int_ {\vert\vec{p}\vert\leq\Lambda}  
+\frac{d^d p}{(2\pi)^d}  
+\frac{1}{2\sqrt{\vec{p}^{,2}+m^2}}\\
+&\sim  
+\begin{cases}  
+\dfrac{1}{2\pi}\ln\dfrac{\Lambda}{m}, & d=1,\\
+\dfrac{\Lambda}{4\pi}, & d=2 \\
+\dfrac{\Lambda^2}{8\pi^2}  
+-\dfrac{m^2}{8\pi^2}\ln\dfrac{2\Lambda}{m},  
+& d=3.  
+\end{cases}  
+\end{aligned}  
 $$
 
 For example, in $\phi^4$ theory,
 
-$$
-\phi^4(\vec{x})
-=:\phi^4(\vec{x}):_a
-+6\Delta_ {d}:\phi^2(\vec{x}):_a
-+3\Delta_ {d}^{\,2}.
-$$
-
-Consequently, defining the Hamiltonian in plane-wave normal-ordered form absorbs every same-vertex tadpole loop $\Delta_ {d}$ into the parameters automatically, regardless of $d$. The defining Hamiltonian can therefore be written cleanly in any dimension as
-
-$$
-H=\int d^d x\,\mathcal{N}_ {a}\left[
-\frac{1}{2}\pi^2(\vec{x})
-+\frac{1}{2}(\nabla\phi(\vec{x}))^2
-+V(\phi(\vec{x}))
-+\mathcal{H}_ {\mathrm{c.t.}}(\phi,\pi,\nabla\phi)
-\right],
+$$  
+\phi^4(\vec{x})  
+=:\phi^4(\vec{x}):_ a  
++6\Delta_  {d}:\phi^2(\vec{x}):_ a  
++3\Delta_  {d}^{,2}.  
 $$
 
-where $\mathcal{H}_ {\mathrm{c.t.}}$ denotes **all counterterms in the Hamiltonian density**, including the mass, coupling, wavefunction and vacuum-energy counterterms. The vacuum-energy counterterm is fixed by requiring the true vacuum to have zero energy.
+Consequently, defining the Hamiltonian in plane-wave normal-ordered form absorbs every same-vertex tadpole loop $\Delta_  {d}$ into the parameters automatically, regardless of $d$. The defining Hamiltonian can therefore be written cleanly in any dimension as
 
-A natural first guess for the quantum domain-wall state is the **unsqueezed coherent state** generated by acting on $\vert\Omega\rangle_0$ with the displacement operator
+$$  
+H=\int d^d x,\mathcal{N}_  {a}\left[  
+\frac{1}{2}\pi^2(\vec{x})  
++\frac{1}{2}(\nabla\phi(\vec{x}))^2  
++V(\phi(\vec{x}))  
++\mathcal{H}_  {\mathrm{c.t.}}(\phi,\pi,\nabla\phi)  
+\right],  
+$$
 
-$$
-D_ {f}:=\exp\left(-i\int d^d x\,f(z)\pi(\vec{x})\right):
+where $\mathcal{H}_  {\mathrm{c.t.}}$ denotes **all counterterms in the Hamiltonian density**, including the mass, coupling, wavefunction and vacuum-energy counterterms. The vacuum-energy counterterm is fixed by requiring the true vacuum to have zero energy.
+
+A natural first guess for the quantum domain-wall state is the **unsqueezed coherent state** generated by acting on $\vert\Omega\rangle_ 0$ with the displacement operator
+
+$$  
+D_  {f}:=\exp\left(-i\int d^d x,f(z)\pi(\vec{x})\right):  
 $$
 
-$$
-\vert K_ {\mathrm{coh}}\rangle
-:=D_ {f}\vert\Omega\rangle_0.
+$$  
+\vert K_  {\mathrm{coh}}\rangle  
+:=D_  {f}\vert\Omega\rangle_ 0.  
 $$
 
 In the passive perspective, we keep the single Hamiltonian $H$ fixed and introduce the shifted fluctuation operator
 
-$$
-\varphi(\vec{x})
-:=D_ {f}\phi(\vec{x})D_ {f}^{\dagger}
-=\phi(\vec{x})-f(z),
+$$  
+\varphi(\vec{x})  
+:=D_  {f}\phi(\vec{x})D_  {f}^{\dagger}  
+=\phi(\vec{x})-f(z),  
 $$
 
 together with the shifted plane-wave operators
 
-$$
-\begin{aligned}
-\widetilde A_ {\vec{p}}
-&:=D_ {f}A_ {\vec{p}}D_ {f}^{\dagger}
-=A_ {\vec{p}}-\omega_ {\vec{p}}\widetilde f(\vec{p}),\\
-\widetilde A_ {\vec{p}}^{\ddagger}
-&:=D_ {f}A_ {\vec{p}}^{\ddagger}D_ {f}^{\dagger}
-=A_ {\vec{p}}^{\ddagger}
--\frac{1}{2}\widetilde f(-\vec{p}).
-\end{aligned}
-$$
-
-Because $\widetilde A_ {\vec{p}}\vert K_ {\mathrm{coh}}\rangle
-=D_ {f}A_ {\vec{p}}\vert\Omega\rangle_0=0$, the trial state reproduces the exact classical profile:
-
-$$
-\begin{aligned}
-\langle K_ {\mathrm{coh}}\vert
-\phi(\vec{x})\vert K_ {\mathrm{coh}}\rangle
-&=f(z)
-+\langle K_ {\mathrm{coh}}\vert
-\varphi(\vec{x})\vert K_ {\mathrm{coh}}\rangle\\
-&=f(z).
-\end{aligned}
+$$  
+\begin{aligned}  
+\widetilde A_  {\vec{p}}  
+&:=D_  {f}A_  {\vec{p}}D_  {f}^{\dagger}  
+=A_  {\vec{p}}-\omega_  {\vec{p}}\widetilde f(\vec{p}),\  
+\widetilde A_  {\vec{p}}^{\ddagger}  
+&:=D_  {f}A_  {\vec{p}}^{\ddagger}D_  {f}^{\dagger}  
+=A_  {\vec{p}}^{\ddagger}  
+-\frac{1}{2}\widetilde f(-\vec{p}).  
+\end{aligned}  
 $$
 
-Because $D_ {f}$ shifts $\phi(\vec{x})$ by a c-number, plane-wave normal ordering commutes with the shift:
+Because $\widetilde A_  {\vec{p}}\vert K_  {\mathrm{coh}}\rangle =D_  {f}A_  {\vec{p}}\vert\Omega\rangle_ 0=0$, the trial state reproduces the exact classical profile:
 
-$$
-:\phi^n(\vec{x}):_a
-=:(\varphi(\vec{x})+f(z))^n:
-_{\widetilde a}.
-$$
-
-Since every non-trivial normal-ordered monomial in $(\varphi,\pi)$ has zero expectation value in $\vert K_ {\mathrm{coh}}\rangle$, **all quantum fluctuation terms vanish identically in $\vert K_ {\mathrm{coh}}\rangle$ in every dimension $d$**.
-
-Dividing by the transverse wall area $A_ {\perp}=\int d^{d-1}x_ {\perp}$ and subtracting the vacuum energy, the energy per unit transverse area (tension) of $\vert K_ {\mathrm{coh}}\rangle$ is
-
-$$
-\begin{aligned}
-\rho_ {\mathrm{coh}}
-&:=\frac{
-\langle K_ {\mathrm{coh}}\vert H\vert K_ {\mathrm{coh}}\rangle
--{}_0\langle\Omega\vert H\vert\Omega\rangle_0
-}{A_ {\perp}}\\
-&=\underbrace{
-\int_{-\infty}^{+\infty}dz
-\left[\frac{1}{2}(f'(z))^2+V(f(z))\right]
-}_{\rho_ {\mathrm{cl}}\text{ (finite)}}\\
-&\quad+\int_{-\infty}^{+\infty}dz\,
-\left[
-\mathcal{H}_ {\mathrm{c.t.}}[f,0]
--\mathcal{H}_ {\mathrm{c.t.}}[0,0]
-\right].
-\end{aligned}
+$$  
+\begin{aligned}  
+\langle K_  {\mathrm{coh}}\vert  
+\phi(\vec{x})\vert K_  {\mathrm{coh}}\rangle  
+&=f(z)  
++\langle K_  {\mathrm{coh}}\vert  
+\varphi(\vec{x})\vert K_  {\mathrm{coh}}\rangle\\
+&=f(z).  
+\end{aligned}  
 $$
 
-Here $\mathcal{H}_ {\mathrm{c.t.}}[f,0]$ means that the complete counterterm density is evaluated on the background $\phi=f(z)$ and $\pi=0$, with spatial derivatives acting on $f(z)$.
+Because $D_  {f}$ shifts $\phi(\vec{x})$ by a c-number, plane-wave normal ordering commutes with the shift:
 
-This identity isolates the true mechanism of Coleman's divergence. Because $\vert K_ {\mathrm{coh}}\rangle$ contributes zero loop energy to the normal-ordered Hamiltonian, it exposes any UV-divergent non-tadpole counterterms required by the vacuum sector with nothing to cancel them.
+$$  
+:\phi^n(\vec{x}):_ a  
+=:(\varphi(\vec{x})+f(z))^n:  
+_ {\widetilde a}.  
+$$
+
+Since every non-trivial normal-ordered monomial in $(\varphi,\pi)$ has zero expectation value in $\vert K_  {\mathrm{coh}}\rangle$, **all quantum fluctuation terms vanish identically in $\vert K_  {\mathrm{coh}}\rangle$ in every dimension $d$**.
+
+Dividing by the transverse wall area $A_  {\perp}=\int d^{d-1}x_  {\perp}$ and subtracting the vacuum energy, the energy per unit transverse area (tension) of $\vert K_  {\mathrm{coh}}\rangle$ is
+
+$$  
+\begin{aligned}  
+\rho_  {\mathrm{coh}}  
+&:=\frac{  
+\langle K_  {\mathrm{coh}}\vert H\vert K_  {\mathrm{coh}}\rangle  
+-{}_ 0\langle\Omega\vert H\vert\Omega\rangle_ 0  
+}{A_  {\perp}}\\  
+&=\underbrace{  
+\int_ {-\infty}^{+\infty}dz  
+\left[\frac{1}{2}(f'(z))^2+V(f(z))\right]  
+}_ {\rho_  {\mathrm{cl}}\text{ (finite)}}\\  
+&\quad+\int_ {-\infty}^{+\infty}dz,  
+\left[  
+\mathcal{H}_  {\mathrm{c.t.}}[f,0]  
+-\mathcal{H}_  {\mathrm{c.t.}}[0,0]  
+\right].  
+\end{aligned}  
+$$
+
+Here $\mathcal{H}_  {\mathrm{c.t.}}[f,0]$ means that the complete counterterm density is evaluated on the background $\phi=f(z)$ and $\pi=0$, with spatial derivatives acting on $f(z)$.
+
+This identity isolates the true mechanism of Coleman's divergence. Because $\vert K_  {\mathrm{coh}}\rangle$ contributes zero loop energy to the normal-ordered Hamiltonian, it exposes any UV-divergent non-tadpole counterterms required by the vacuum sector with nothing to cancel them.
 
 By contrast, dropping normal ordering without keeping the compensating tadpole mass counterterm only manufactures a spurious
 
-$$
--\frac{1}{2}[V^{(2)}(f)-m^2]\Delta_ {d}
-\sim-\Lambda^2
+$$  
+-\frac{1}{2}[V^{(2)}(f)-m^2]\Delta_  {d}  
+\sim-\Lambda^2  
 $$
 
 artifact in $d=3$, with the wrong sign. By the variational principle, a trial state evaluated in a renormalized, bounded-below Hamiltonian can only diverge to $+\infty$.
@@ -396,425 +395,400 @@ artifact in $d=3$, with the wrong sign. By the variational principle, a trial st
 
 To determine the one-loop counterterm contribution and see directly why Coleman's divergence depends on the spatial dimension $d$, substitute
 
-$$
-\phi(\vec{x})=f(z)+\varphi(\vec{x})
+$$  
+\phi(\vec{x})=f(z)+\varphi(\vec{x})  
 $$
 
 into the same Hamiltonian $H$. The $\mathcal{O}(\lambda^{-1/2})$ linear term vanishes by the classical equation of motion
 
-$$
-f''(z)=V^{(1)}(f(z)),
+$$  
+f''(z)=V^{(1)}(f(z)),  
 $$
 
 leaving the $\mathcal{O}(\lambda^0)$ quadratic Hamiltonian density
 
-$$
-\mathcal{H}'_2
-=\frac{1}{2}\pi^2
-+\frac{1}{2}(\nabla\varphi)^2
-+\frac{1}{2}V^{(2)}(f(z))\varphi^2.
+$$  
+\mathcal{H}'_ 2  
+=\frac{1}{2}\pi^2  
++\frac{1}{2}(\nabla\varphi)^2  
++\frac{1}{2}V^{(2)}(f(z))\varphi^2.  
 $$
 
 The leading quadratic contribution to the Hamiltonian in the shifted-field representation is therefore
 
-$$
-H'_2=\int d^d x\,\mathcal{N}_ {a}[\mathcal{H}'_2].
+$$  
+H'_ 2=\int d^d x,\mathcal{N}_  {a}[\mathcal{H}'_ 2].  
 $$
 
-The prime here is only a notation for the shifted-field representation of the same Hamiltonian. It does not denote a different physical Hamiltonian. This follows the convention $H'_2=A+B+C$ used in the earlier kink-mass note.
+The prime here is only a notation for the shifted-field representation of the same Hamiltonian. It does not denote a different physical Hamiltonian. This follows the convention $H'_ 2=A+B+C$ used in the earlier kink-mass note.
 
 For comparison, define the free vacuum Hamiltonian density and its integral by
 
-$$
-\begin{aligned}
-\mathcal{H}_0
-&=\frac{1}{2}\pi^2
-+\frac{1}{2}(\nabla\varphi)^2
-+\frac{1}{2}m^2\varphi^2,\\
-H_0&=\int d^d x\,\mathcal{N}_ {a}[\mathcal{H}_0].
-\end{aligned}
+$$  
+\begin{aligned}  
+\mathcal{H}_ 0  
+&=\frac{1}{2}\pi^2  
++\frac{1}{2}(\nabla\varphi)^2  
++\frac{1}{2}m^2\varphi^2,\\ 
+H_ 0&=\int d^d x,\mathcal{N}_  {a}[\mathcal{H}_ 0].  
+\end{aligned}  
 $$
 
 Then
 
-$$
-H'_2
-=H_0+\frac{1}{2}\int d^d x\,
-U(z)\mathcal{N}_ {a}[\varphi^2],
+$$  
+H'_ 2  
+=H_ 0+\frac{1}{2}\int d^d x,  
+U(z)\mathcal{N}_  {a}[\varphi^2],  
 $$
 
 where
 
-$$
-U(z):=V^{(2)}(f(z))-m^2.
+$$  
+U(z):=V^{(2)}(f(z))-m^2.  
 $$
 
 It is important to distinguish the Hamiltonians from the spatial fluctuation operators. Define the latter as
 
-$$
-\begin{aligned}
-\mathcal{O}_0&:=-\nabla^2+m^2,\\
-\mathcal{O}_K&:=-\nabla^2+V^{(2)}(f(z))
-=\mathcal{O}_0+U(z).
-\end{aligned}
-$$
-
-Thus $\mathcal{O}_0$ is the free vacuum fluctuation operator, whereas $\mathcal{O}_K$ is the fluctuation operator in the kink background. The kink normal modes satisfy
-
-$$
-\mathcal{O}_K\mathfrak{g}_k
-=\omega_k^2\mathfrak{g}_k.
+$$  
+\begin{aligned}  
+\mathcal{O}_ 0&:=-\nabla^2+m^2,\\  
+\mathcal{O}_ K&:=-\nabla^2+V^{(2)}(f(z))  
+=\mathcal{O}_ 0+U(z).  
+\end{aligned}  
 $$
 
-Let $\vert K\rangle_0$ denote the leading-order **squeezed** coherent state, which places the kink normal modes into their ground state. Equivalently, it is annihilated by the corresponding kink normal-mode annihilation operators $B_k$.
+Thus $\mathcal{O}_ 0$ is the free vacuum fluctuation operator, whereas $\mathcal{O}_ K$ is the fluctuation operator in the kink background. The kink normal modes satisfy
+
+$$  
+\mathcal{O}_ K\mathfrak{g}_ k  
+=\omega_ k^2\mathfrak{g}_ k.  
+$$
+
+Let $\vert K\rangle_ 0$ denote the leading-order **squeezed** coherent state, which places the kink normal modes into their ground state. Equivalently, it is annihilated by the corresponding kink normal-mode annihilation operators $B_ k$.
 
 The normal-ordering subtraction is most conveniently expressed directly in terms of the two spatial fluctuation operators. We have
 
 $$
-{}_0\langle K\vert H'_2\vert K\rangle_0
-=
-\frac{1}{2}\operatorname{Tr}
-\left(\sqrt{\mathcal{O}_K}-\sqrt{\mathcal{O}_0}\right)
--\frac{1}{4}\operatorname{Tr}
-\left(\mathcal{O}_0^{-1/2}U\right).
+\frac{1}{2}\operatorname{Tr}  
+\left(\sqrt{\mathcal{O}_ K}-\sqrt{\mathcal{O}_ 0}\right)  
+-\frac{1}{4}\operatorname{Tr}  
+\left(\mathcal{O}_ 0^{-1/2}U\right).  
 $$
 
 The last term is precisely the vacuum normal-ordering subtraction. In particular,
 
-$$
-\langle K_ {\mathrm{coh}}\vert H'_2
-\vert K_ {\mathrm{coh}}\rangle=0.
+$$  
+\langle K_  {\mathrm{coh}}\vert H'_ 2  
+\vert K_  {\mathrm{coh}}\rangle=0.  
 $$
 
 Consequently, the exact one-loop tension shift obtained by squeezing
 
-$$
-\vert K_ {\mathrm{coh}}\rangle\longrightarrow\vert K\rangle_0
+$$  
+\vert K_  {\mathrm{coh}}\rangle\longrightarrow\vert K\rangle_ 0  
 $$
 
 is
 
 $$
-\rho_1
-:=\frac{{}_0\langle K\vert H'_2\vert K\rangle_0}
-{A_ {\perp}}
-=
-\frac{1}{2A_ {\perp}}
-\operatorname{Tr}\left(
-\sqrt{\mathcal{O}_K}
--\sqrt{\mathcal{O}_0}
--\frac{1}{2}\mathcal{O}_0^{-1/2}U
-\right).
+\frac{1}{2A_  {\perp}}  
+\operatorname{Tr}\left(  
+\sqrt{\mathcal{O}_ K}  
+-\sqrt{\mathcal{O}_ 0}  
+-\frac{1}{2}\mathcal{O}_ 0^{-1/2}U  
+\right).  
 $$
 
 Using the identity
 
 $$
-\frac{1}{2}\operatorname{Tr}
-(\sqrt{\mathcal{O}_K}-\sqrt{\mathcal{O}_0})
-=
-\frac{1}{2}\int_{-\infty}^{+\infty}
-\frac{d\omega}{2\pi}
-\operatorname{Tr}\ln(1+G_0(\omega)U),
+\frac{1}{2}\int_ {-\infty}^{+\infty}  
+\frac{d\omega}{2\pi}  
+\operatorname{Tr}\ln(1+G_ 0(\omega)U),  
 $$
 
 with
 
-$$
-G_0(\omega)=(\omega^2+\mathcal{O}_0)^{-1},
+$$  
+G_ 0(\omega)=(\omega^2+\mathcal{O}_ 0)^{-1},  
 $$
 
 and expanding
 
-$$
-\ln(1+G_0U)
-=G_0U-\frac{1}{2}(G_0U)^2+\mathcal{O}(U^3),
+$$  
+\ln(1+G_ 0U)  
+=G_ 0U-\frac{1}{2}(G_ 0U)^2+\mathcal{O}(U^3),  
 $$
 
 we find:
 
 - The $\mathcal{O}(U^1)$ term evaluates to
+    
 
-$$
-\frac{1}{2}\int\frac{d\omega}{2\pi}
-\operatorname{Tr}(G_0U)
-=\frac{1}{4}\operatorname{Tr}
-(\mathcal{O}_0^{-1/2}U),
+$$  
+\frac{1}{2}\int\frac{d\omega}{2\pi}  
+\operatorname{Tr}(G_ 0U)  
+=\frac{1}{4}\operatorname{Tr}  
+(\mathcal{O}_ 0^{-1/2}U),  
 $$
 
 which cancels the normal-ordering subtraction term identically.
 
 - The expansion therefore begins at $\mathcal{O}(U^2)$. Performing the $\omega$ contour integral using
+    
 
-$$
-\begin{aligned}
-&\int_{-\infty}^{+\infty}\frac{d\omega}{2\pi}
-\frac{1}{(\omega^2+\omega_1^2)(\omega^2+\omega_2^2)}\\
-&\qquad=
-\frac{1}{2\omega_1\omega_2(\omega_1+\omega_2)}
-\end{aligned}
+$$  
+\begin{aligned}  
+&\int_ {-\infty}^{+\infty}\frac{d\omega}{2\pi}  
+\frac{1}{(\omega^2+\omega_ 1^2)(\omega^2+\omega_ 2^2)}\  
+&\qquad=  
+\frac{1}{2\omega_ 1\omega_ 2(\omega_ 1+\omega_ 2)}  
+\end{aligned}  
 $$
 
 yields
 
-$$
-\rho_1
-=-\frac{1}{4}\int_{-\infty}^{+\infty}
-\frac{dq_z}{2\pi}\,
-\vert\widetilde U(q_z)\vert^2J_ {d}(q_z)
-+\mathcal{O}(U^3),
+$$  
+\rho_ 1  
+=-\frac{1}{4}\int_ {-\infty}^{+\infty}  
+\frac{dq_ z}{2\pi},  
+\vert\widetilde U(q_ z)\vert^2J_  {d}(q_ z)  
++\mathcal{O}(U^3),  
 $$
 
 where
 
-$$
-\widetilde U(q_z)
-:=\int_{-\infty}^{+\infty}dz\,
-e^{-iq_z z}U(z),
+$$  
+\widetilde U(q_ z)  
+:=\int_ {-\infty}^{+\infty}dz,  
+e^{-iq_ z z}U(z),  
 $$
 
-$\vec q=(q_z,\vec 0_ {\perp})$, and $J_ {d}(q_z)$ is the one-loop spatial bubble integral:
+$\vec q=(q_ z,\vec 0_  {\perp})$, and $J_  {d}(q_ z)$ is the one-loop spatial bubble integral:
 
 $$
-J_ {d}(q_z)
-:=
-\int_{\vert\vec p\vert\leq\Lambda}
-\frac{d^d p}{(2\pi)^d}
-\frac{1}{
-2\omega_ {\vec p}
-\omega_ {\vec p+\vec q}
-(\omega_ {\vec p}+\omega_ {\vec p+\vec q})
-}
-\sim
-\int^\Lambda\frac{p^{d-1}\,dp}{p^3}
-=
-\int^\Lambda p^{d-4}\,dp.
+\int^\Lambda p^{d-4},dp.  
 $$
 
 All $\mathcal{O}(U^n)$ terms with $n\geq3$ scale as
 
-$$
-\int^\Lambda p^{d-2n}\,dp,
+$$  
+\int^\Lambda p^{d-2n},dp,  
 $$
 
 which are ultraviolet convergent for all $d\leq3$.
 
-The power counting $J_ {d}\sim\int^\Lambda p^{d-4}\,dp$ immediately determines the behavior of $\vert K_ {\mathrm{coh}}\rangle$ across spatial dimensions:
+The power counting $J_  {d}\sim\int^\Lambda p^{d-4},dp$ immediately determines the behavior of $\vert K_  {\mathrm{coh}}\rangle$ across spatial dimensions:
 
-- **$d=1$ ($1+1$ dimensions):** $J_1\sim\int^\Lambda p^{-3}\,dp$ is UV-finite, and in fact every non-tadpole diagram in a scalar theory with non-derivative interactions is UV-finite to all loop orders. Hence there is no non-tadpole counterterm contribution at one loop, and the unsqueezed coherent state has finite energy equal to the classical kink mass:
+- **$d=1$ ($1+1$ dimensions):** $J_ 1\sim\int^\Lambda p^{-3},dp$ is UV-finite, and in fact every non-tadpole diagram in a scalar theory with non-derivative interactions is UV-finite to all loop orders. Hence there is no non-tadpole counterterm contribution at one loop, and the unsqueezed coherent state has finite energy equal to the classical kink mass:
+    
 
-$$
-\langle K_ {\mathrm{coh}}\vert H
-\vert K_ {\mathrm{coh}}\rangle
-=Q_0<\infty.
-$$
-
-It is not an eigenstate of $H$, however: it sits above the true one-loop ground state by an excess energy $\vert Q_1\vert\sim\mathcal{O}(m)$ and relaxes by radiating mesons to spatial infinity.
-
-- **$d=2$ ($2+1$ dimensions):** Normal ordering removes the linearly divergent tadpole ($\Delta_2\sim\Lambda$), and the one-loop bubble integral $J_2\sim\int^\Lambda p^{-2}\,dp$ is still UV-finite. Consequently, no Coleman divergence appears at one loop in $2+1$ dimensions: both $\rho_ {\mathrm{coh}}=\rho_ {\mathrm{cl}}$ and $\rho_1$ are finite. Coleman's warning in $d=2$ applies starting at **two loops**, where the vacuum sunset diagram forces a logarithmically divergent non-tadpole mass counterterm $\delta m^2_ {(2\text{-loop})}\sim\lambda^2\ln(\Lambda/m)$ into $\mathcal{H}_ {\mathrm{c.t.}}$, causing $\rho_ {\mathrm{coh}}$ to diverge at $\mathcal{O}(\lambda)$.
-
-- **$d=3$ ($3+1$ dimensions):** $J_3\sim\int^\Lambda p^{-1}\,dp$ is **logarithmically divergent**. Evaluating the large-$p$ tail with $\vert\vec p\vert\leq\Lambda$ gives
-
-$$
-\begin{aligned}
-J_3(q_z)
-&=\frac{4\pi}{(2\pi)^3}
-\int_0^\Lambda
-\frac{p^2\,dp}{4(p^2+m^2)^{3/2}}
-+\text{finite}(q_z)\\
-&=\frac{1}{8\pi^2}\ln\left(\frac{\Lambda}{m}\right)
-+\text{finite}(q_z).
-\end{aligned}
+$$  
+\langle K_  {\mathrm{coh}}\vert H  
+\vert K_  {\mathrm{coh}}\rangle  
+=Q_ 0<\infty.  
 $$
 
-Because the coefficient of $\ln(\Lambda/m)$ is independent of $q_z$, Parseval's identity
+It is not an eigenstate of $H$, however: it sits above the true one-loop ground state by an excess energy $\vert Q_ 1\vert\sim\mathcal{O}(m)$ and relaxes by radiating mesons to spatial infinity.
 
+- **$d=2$ ($2+1$ dimensions):** Normal ordering removes the linearly divergent tadpole ($\Delta_ 2\sim\Lambda$), and the one-loop bubble integral $J_ 2\sim\int^\Lambda p^{-2},dp$ is still UV-finite. Consequently, no Coleman divergence appears at one loop in $2+1$ dimensions: both $\rho_  {\mathrm{coh}}=\rho_  {\mathrm{cl}}$ and $\rho_ 1$ are finite. Coleman's warning in $d=2$ applies starting at **two loops**, where the vacuum sunset diagram forces a logarithmically divergent non-tadpole mass counterterm $\delta m^2_  {(2\text{-loop})}\sim\lambda^2\ln(\Lambda/m)$ into $\mathcal{H}_  {\mathrm{c.t.}}$, causing $\rho_  {\mathrm{coh}}$ to diverge at $\mathcal{O}(\lambda)$.
+    
+- **$d=3$ ($3+1$ dimensions):** $J_ 3\sim\int^\Lambda p^{-1},dp$ is **logarithmically divergent**. Evaluating the large-$p$ tail with $\vert\vec p\vert\leq\Lambda$ gives
+    
+
+$$  
+\begin{aligned}  
+J_ 3(q_ z)  
+&=\frac{4\pi}{(2\pi)^3}  
+\int_ 0^\Lambda  
+\frac{p^2,dp}{4(p^2+m^2)^{3/2}}  
++\text{finite}(q_ z)\  
+&=\frac{1}{8\pi^2}\ln\left(\frac{\Lambda}{m}\right)  
++\text{finite}(q_ z).  
+\end{aligned}  
 $$
-\int\frac{dq_z}{2\pi}
-\vert\widetilde U(q_z)\vert^2
-=\int dz\,U(z)^2
+
+Because the coefficient of $\ln(\Lambda/m)$ is independent of $q_ z$, Parseval's identity
+
+$$  
+\int\frac{dq_ z}{2\pi}  
+\vert\widetilde U(q_ z)\vert^2  
+=\int dz,U(z)^2  
 $$
 
 gives the exact one-loop UV divergence of the squeezing energy for any smooth domain wall $f(z)$:
 
-$$
-\rho_1
-=-\frac{1}{32\pi^2}
-\ln\left(\frac{\Lambda}{m}\right)
-\int_{-\infty}^{+\infty}dz
-\left[V^{(2)}(f(z))-m^2\right]^2
-+\text{finite}.
+$$  
+\rho_ 1  
+=-\frac{1}{32\pi^2}  
+\ln\left(\frac{\Lambda}{m}\right)  
+\int_ {-\infty}^{+\infty}dz  
+\left[V^{(2)}(f(z))-m^2\right]^2  
++\text{finite}.  
 $$
 
 ---
 
 ### 5.3 One-Loop Counterterm and Coleman's Divergence in $3+1$ Dimensions
 
-To determine $\mathcal{H}_ {\mathrm{c.t.}}^{(1)}$ in $3+1$ dimensions from the vacuum sector alone, evaluate the one-loop contribution to the effective potential in a spatially constant background $\phi$, with local squared mass
+To determine $\mathcal{H}_  {\mathrm{c.t.}}^{(1)}$ in $3+1$ dimensions from the vacuum sector alone, evaluate the one-loop contribution to the effective potential in a spatially constant background $\phi$, with local squared mass
 
-$$
-M^2(\phi):=V^{(2)}(\phi).
+$$  
+M^2(\phi):=V^{(2)}(\phi).  
 $$
 
 The normal-ordering subtraction is explicitly included below. Subtracting the tadpole contribution
 
-$$
-\frac{1}{2}\Delta_3[M^2(\phi)-m^2]
+$$  
+\frac{1}{2}\Delta_ 3[M^2(\phi)-m^2]  
 $$
 
 from the un-normal-ordered zero-point energy
 
-$$
-\frac{1}{2}\int_{\vert\vec p\vert\leq\Lambda}
-\frac{d^3p}{(2\pi)^3}
-\left(\sqrt{p^2+M^2}-\sqrt{p^2+m^2}\right)
+$$  
+\frac{1}{2}\int_ {\vert\vec p\vert\leq\Lambda}  
+\frac{d^3p}{(2\pi)^3}  
+\left(\sqrt{p^2+M^2}-\sqrt{p^2+m^2}\right)  
 $$
 
 yields
 
-$$
-\begin{aligned}
-V_ {1-\mathrm{loop}}(\phi)
-&=
-\left[
-\frac{\Lambda^2}{16\pi^2}(M^2-m^2)
--\frac{M^4-m^4}{32\pi^2}
-\ln\frac{\Lambda}{m}
+$$  
+\begin{aligned}  
+V_  {1-\mathrm{loop}}(\phi)  
+&=  
+\left[  
+\frac{\Lambda^2}{16\pi^2}(M^2-m^2)  
+-\frac{M^4-m^4}{32\pi^2}  
+\ln\frac{\Lambda}{m}  
 \right]\\
-&\quad-
-\left[
-\frac{\Lambda^2}{16\pi^2}(M^2-m^2)
--\frac{m^2(M^2-m^2)}{16\pi^2}
-\ln\frac{\Lambda}{m}
-\right]
+&\quad-  
+\left[  
+\frac{\Lambda^2}{16\pi^2}(M^2-m^2)  
+-\frac{m^2(M^2-m^2)}{16\pi^2}  
+\ln\frac{\Lambda}{m}  
+\right]  
 +\text{finite}\\
-&=
--\frac{\left[V^{(2)}(\phi)-m^2\right]^2}{32\pi^2}
-\ln\left(\frac{\Lambda}{m}\right)
-+\text{finite}.
-\end{aligned}
+&=  
+-\frac{\left[V^{(2)}(\phi)-m^2\right]^2}{32\pi^2}  
+\ln\left(\frac{\Lambda}{m}\right)  
++\text{finite}.  
+\end{aligned}  
 $$
 
 The quadratic $\Lambda^2$ terms cancel identically, leaving a negative logarithmic divergence. Renormalizing the vacuum sector therefore fixes the field-dependent part of the one-loop counterterm density to be strictly positive:
 
 $$
-\left.
-\mathcal{H}_ {\mathrm{c.t.}}^{(1)}(\phi)
-\right\vert_ {\mathrm{field\text{-}dependent}}
-=
-+\frac{\left[V^{(2)}(\phi)-m^2\right]^2}{32\pi^2}
-\ln\left(\frac{\Lambda}{m}\right)
-+\text{finite}.
++\frac{\left[V^{(2)}(\phi)-m^2\right]^2}{32\pi^2}  
+\ln\left(\frac{\Lambda}{m}\right)  
++\text{finite}.  
 $$
 
-The field-independent vacuum-energy counterterm is also included in $\mathcal{H}_ {\mathrm{c.t.}}$ and is fixed by the zero-vacuum-energy condition.
+The field-independent vacuum-energy counterterm is also included in $\mathcal{H}_  {\mathrm{c.t.}}$ and is fixed by the zero-vacuum-energy condition.
 
 In $\phi^4$ theory, where
 
-$$
-V(\phi)
-=\frac{\lambda}{4}\phi^2
-\left(\phi-\frac{\sqrt{2}\,m}{\sqrt{\lambda}}\right)^2,
+$$  
+V(\phi)  
+=\frac{\lambda}{4}\phi^2  
+\left(\phi-\frac{\sqrt{2},m}{\sqrt{\lambda}}\right)^2,  
 $$
 
 this single expression encodes both the one-loop coupling counterterm $\delta\lambda$ and the non-tadpole (bubble) mass counterterm $\delta m^2$.
 
-Evaluating the tension of the unsqueezed coherent state $\vert K_ {\mathrm{coh}}\rangle$ in $3+1$ dimensions now yields a **positive logarithmic ultraviolet divergence**:
+Evaluating the tension of the unsqueezed coherent state $\vert K_  {\mathrm{coh}}\rangle$ in $3+1$ dimensions now yields a **positive logarithmic ultraviolet divergence**:
 
-$$
-\begin{aligned}
-\rho_ {\mathrm{coh}}
-&=\rho_ {\mathrm{cl}}
-+\frac{1}{32\pi^2}\ln\left(\frac{\Lambda}{m}\right)
-\int_{-\infty}^{+\infty}dz
-\left[V^{(2)}(f(z))-m^2\right]^2\\
-&\quad+\text{finite}
-\longrightarrow+\infty.
-\end{aligned}
+$$  
+\begin{aligned}  
+\rho_  {\mathrm{coh}}  
+&=\rho_  {\mathrm{cl}}  
++\frac{1}{32\pi^2}\ln\left(\frac{\Lambda}{m}\right)  
+\int_ {-\infty}^{+\infty}dz  
+\left[V^{(2)}(f(z))-m^2\right]^2\  
+&\quad+\text{finite}  
+\longrightarrow+\infty.  
+\end{aligned}  
 $$
 
 For the $\phi^4$ domain wall,
 
-$$
-U(z)=V^{(2)}(f(z))-m^2
-=-\frac{3}{2}m^2\operatorname{sech}^2\left(\frac{mz}{2}\right),
+$$  
+U(z)=V^{(2)}(f(z))-m^2  
+=-\frac{3}{2}m^2\operatorname{sech}^2\left(\frac{mz}{2}\right),  
 $$
 
 so that
 
-$$
-\int_{-\infty}^{+\infty}dz\,U(z)^2=6m^3
+$$  
+\int_ {-\infty}^{+\infty}dz,U(z)^2=6m^3  
 $$
 
 and
 
-$$
-\rho_ {\mathrm{coh}}
-=\frac{m^3}{3\lambda}
-+\frac{3m^3}{16\pi^2}
-\ln\left(\frac{\Lambda}{m}\right)
-+\text{finite}.
+$$  
+\rho_  {\mathrm{coh}}  
+=\frac{m^3}{3\lambda}  
++\frac{3m^3}{16\pi^2}  
+\ln\left(\frac{\Lambda}{m}\right)  
++\text{finite}.  
 $$
 
-In the squeezed coherent state $\vert K\rangle_0$, adding the one-loop squeezing shift $\rho_1$ cancels the counterterm divergence identically:
+In the squeezed coherent state $\vert K\rangle_ 0$, adding the one-loop squeezing shift $\rho_ 1$ cancels the counterterm divergence identically:
 
-$$
-\begin{aligned}
-\rho_ {\mathrm{squeezed}}
-&=\rho_ {\mathrm{coh}}+\rho_1\\
-&=\rho_ {\mathrm{cl}}
-+\left(\frac{1}{32\pi^2}-\frac{1}{32\pi^2}\right)
-\ln\left(\frac{\Lambda}{m}\right)
-\int_{-\infty}^{+\infty}dz
+$$  
+\begin{aligned}  
+\rho_  {\mathrm{squeezed}}  
+&=\rho_  {\mathrm{coh}}+\rho_ 1\\
+&=\rho_  {\mathrm{cl}}  
++\left(\frac{1}{32\pi^2}-\frac{1}{32\pi^2}\right)  
+\ln\left(\frac{\Lambda}{m}\right)  
+\int_ {-\infty}^{+\infty}dz  
 \left[V^{(2)}(f(z))-m^2\right]^2\\
-&\quad+\text{finite}<\infty.
-\end{aligned}
+&\quad+\text{finite}<\infty.  
+\end{aligned}  
 $$
 
 ---
 
 ### 5.4 Physical and Functional-Analytic Interpretation
 
-Why does $\vert K_ {\mathrm{coh}}\rangle$ fail in $3+1$ dimensions? The displacement operator $D_ {f}$ shifts the one-point expectation value $\langle\phi(\vec{x})\rangle=f(z)$ while leaving the connected two-point function identical to that of the homogeneous vacuum:
+Why does $\vert K_  {\mathrm{coh}}\rangle$ fail in $3+1$ dimensions? The displacement operator $D_  {f}$ shifts the one-point expectation value $\langle\phi(\vec{x})\rangle=f(z)$ while leaving the connected two-point function identical to that of the homogeneous vacuum:
 
-$$
-\begin{aligned}
-&\langle K_ {\mathrm{coh}}\vert
-\varphi(\vec{x})\varphi(\vec{y})
-\vert K_ {\mathrm{coh}}\rangle\\
-&\qquad={}_0\langle\Omega\vert
-\phi(\vec{x})\phi(\vec{y})
-\vert\Omega\rangle_0.
-\end{aligned}
+$$  
+\begin{aligned}  
+&\langle K_  {\mathrm{coh}}\vert  
+\varphi(\vec{x})\varphi(\vec{y})  
+\vert K_  {\mathrm{coh}}\rangle\  
+&\qquad={}_ 0\langle\Omega\vert  
+\phi(\vec{x})\phi(\vec{y})  
+\vert\Omega\rangle_ 0.  
+\end{aligned}  
 $$
 
-In the true ground state of a spatially inhomogeneous curvature $V^{(2)}(f(z))$, short-distance fluctuations must adjust their local amplitude and dispersion to match $V^{(2)}(f(z))$. Because $\vert K_ {\mathrm{coh}}\rangle$ freezes the two-point correlations to the bulk plane-wave vacuum, it cannot generate the negative one-loop fluctuation energy $\rho_1$ needed to offset the positive vacuum counterterm.
+In the true ground state of a spatially inhomogeneous curvature $V^{(2)}(f(z))$, short-distance fluctuations must adjust their local amplitude and dispersion to match $V^{(2)}(f(z))$. Because $\vert K_  {\mathrm{coh}}\rangle$ freezes the two-point correlations to the bulk plane-wave vacuum, it cannot generate the negative one-loop fluctuation energy $\rho_ 1$ needed to offset the positive vacuum counterterm.
 
 A subtle functional-analytic point distinguishes $d=3$ from $d\geq4$. At leading order in $U$, the off-diagonal Bogoliubov kernel connecting plane waves to kink normal modes scales as
 
-$$
-v_ {\vec{k}\vec{p}}
-\sim
-\frac{\widetilde U(p_z-k_z)}
-{2\sqrt{\omega_ {\vec{k}}\omega_ {\vec{p}}}
-(\omega_ {\vec{k}}+\omega_ {\vec{p}})},
+$$  
+v_  {\vec{k}\vec{p}}  
+\sim  
+\frac{\widetilde U(p_ z-k_ z)}  
+{2\sqrt{\omega_  {\vec{k}}\omega_  {\vec{p}}}  
+(\omega_  {\vec{k}}+\omega_  {\vec{p}})},  
 $$
 
 so the density of squeezed meson pairs per unit wall area scales in the UV as
 
 $$
-\frac{\operatorname{Tr}(v^\dagger v)}{A_ {\perp}}
-\sim
-\int^\Lambda\frac{p^{d-1}\,dp}{p^4}
-=
-\int^\Lambda p^{d-5}\,dp.
+\int^\Lambda p^{d-5},dp.  
 $$
 
-In $d=3$, this integral behaves as $\int^\Lambda p^{-2}\,dp$ and is **UV-convergent**. Thus, on a finite transverse area $A_ {\perp}$, the Bogoliubov squeeze operator satisfies Shale's Hilbert-Schmidt criterion: $\vert K_ {\mathrm{coh}}\rangle$ and $\vert K\rangle_0$ actually reside in the *same* Fock space.
+In $d=3$, this integral behaves as $\int^\Lambda p^{-2},dp$ and is **UV-convergent**. Thus, on a finite transverse area $A_  {\perp}$, the Bogoliubov squeeze operator satisfies Shale's Hilbert-Schmidt criterion: $\vert K_  {\mathrm{coh}}\rangle$ and $\vert K\rangle_ 0$ actually reside in the _ same_  Fock space.
 
-Yet the Hamiltonian weights each UV meson pair by an extra factor of energy $\omega_ {\vec{p}}\sim p$, pushing the finite pair density $\int^\Lambda p^{-2}\,dp$ into the logarithmically divergent energy density $\int^\Lambda p^{-1}\,dp$. In $3+1$ dimensions, $\vert K_ {\mathrm{coh}}\rangle$ lies inside Fock space (at finite $A_ {\perp}$) but **outside the form domain of the renormalized Hamiltonian $H$**.
+Yet the Hamiltonian weights each UV meson pair by an extra factor of energy $\omega_  {\vec{p}}\sim p$, pushing the finite pair density $\int^\Lambda p^{-2},dp$ into the logarithmically divergent energy density $\int^\Lambda p^{-1},dp$. In $3+1$ dimensions, $\vert K_  {\mathrm{coh}}\rangle$ lies inside Fock space (at finite $A_  {\perp}$) but **outside the form domain of the renormalized Hamiltonian $H$**.
 
-Squeezing $\vert K_ {\mathrm{coh}}\rangle\to\vert K\rangle_0$ via the normal-mode Bogoliubov transformation restores finiteness at one loop. Beyond one loop (and already at two loops in $2+1$ dimensions), perturbative non-Gaussian corrections $\vert K\rangle_1,\vert K\rangle_2,\ldots$ are likewise required to cancel higher-loop non-tadpole counterterms.
+Squeezing $\vert K_  {\mathrm{coh}}\rangle\to\vert K\rangle_ 0$ via the normal-mode Bogoliubov transformation restores finiteness at one loop. Beyond one loop (and already at two loops in $2+1$ dimensions), perturbative non-Gaussian corrections $\vert K\rangle_ 1,\vert K\rangle_ 2,\ldots$ are likewise required to cancel higher-loop non-tadpole counterterms.
 
 ## 6. The $\phi^4$ Fluctuation Problem, Bogoliubov Squeezing, and the One-Loop Mass
 
@@ -826,9 +800,9 @@ $$
 \mathbb H =  
 \int dx : \left[  
 \frac{1}{2}\pi^2(x)  
-+\frac{1}{2}(\partial_  x\phi(x))^2  
++\frac{1}{2}(\partial_   x\phi(x))^2  
 +V( g\phi(x))  
-\right] :_ A .  
+\right] :_  A .  
 $$
 
 The potential is chosen so that its degenerate minima occur at $\phi=0$ and $\phi=\sqrt{2}m/ g$:
@@ -844,7 +818,7 @@ $$
 m^2 =  
 \left.  
 \frac{d^2 V( g\phi)}{d\phi^2}  
-\right\vert _ {\phi=0,\sqrt{2}m/ g}.  
+\right\vert _  {\phi=0,\sqrt{2}m/ g}.  
 $$
 
 The static classical equation of motion,
@@ -921,7 +895,7 @@ $$
 \left[  
 \frac{1}{2}(f'(x))^2  
 +V( gf(x))  
-\right]\  
+\right]\\
 &=\frac{m^3}{3\lambda}.  
 \end{aligned}  
 $$
@@ -937,7 +911,7 @@ $$
 -f''(x)  
 +\frac{1}{ g}  
 V^{(1)}( gf(x))  
-\right]\varphi(x)\  
+\right]\varphi(x)\\
 &=0.  
 \end{aligned}  
 $$
