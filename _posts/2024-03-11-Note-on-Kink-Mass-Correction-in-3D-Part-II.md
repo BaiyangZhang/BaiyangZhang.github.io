@@ -5,8 +5,6 @@ subtitle:
 date: 2024-03-11 
 author: Baiyang Zhang 
 catalog: true 
-tags:
-- kink description:
 ---
 
 - [1. Domain wall in phi-fourth model](#domain-wall-in-phi-fourth-model)
