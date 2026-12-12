@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/2025-04-30-Electromagnetic-Connection.md",
+                "file": "_posts/2024-08-25-Constructing-a-Finite-Tension-Domain-Wall-in-4D-Part-II.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "2025-04-30-Electromagnetic-Connection"
+              "title": "2024-08-25-Constructing-a-Finite-Tension-Domain-Wall-in-4D-Part-II"
             }
           }
         ],
@@ -235,6 +235,9 @@
   },
   "active": "77f62d35f67ca610",
   "lastOpenFiles": [
+    "_posts/2024-03-11-Note-on-Kink-Mass-Correction-in-3D-Part-II.md",
+    "_posts/2024-03-10-Note-on-Kink-Mass-Correction-in-3D-Part-I.md",
+    "_posts/2025-04-30-Electromagnetic-Connection.md",
     "_posts/2025-03-14-Mass-Renormalization.md",
     "_posts/2025-03-09-Introduction-to-Resurgence-2.md",
     "_posts/2025-03-03-Lie-Groups.md",
@@ -249,8 +252,6 @@
     "_posts/2023-12-7-Transseries-Lecture-2.md",
     "_posts/2024-07-15-Constructing-a-Finite-Tension-Domain-Wall-in-4D-Part-I.md",
     "_posts/2024-5-8-Classical-Lumps-and-Their-Quantum-Descendants.md",
-    "_posts/2024-03-11-Note-on-Kink-Mass-Correction-in-3D-Part-II.md",
-    "_posts/2024-03-10-Note-on-Kink-Mass-Correction-in-3D-Part-I.md",
     "passive LSPT paper.md",
     "_posts/2025-10-12-Rules-for-Jarah-Diagrams.md",
     "_posts/2025-10-12-Calculating-States-Using-Diagrams.md",
@@ -262,7 +263,6 @@
     "reports/psresultdesktop.svg",
     "reports/deep-research-report.md",
     "file:D:/OneDrive/MDNotes/tsallis_irt_analysis_plan.md",
-    "tem.md",
     "reports/deep-research-report.md.crdownload",
     "Pasted image 20261114180514.png",
     "Pasted image 20261114150447.png",

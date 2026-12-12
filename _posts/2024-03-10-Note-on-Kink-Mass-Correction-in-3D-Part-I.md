@@ -1,9 +1,8 @@
 ---
-
-layout: post title: Note on the kink mass correction in 3D Part I subtitle: date: 2024-03-10 author: Baiyang Zhang header-img: catalog: true tags:
-
-- kink
-
+layout: post 
+title: Note on the kink mass correction in 3D Part I 
+date: 2024-03-10 
+author: Baiyang Zhang 
 ---
 
 - [1 Introduction](#1-introduction)
