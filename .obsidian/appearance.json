@@ -1,8 +1,8 @@
 {
   "theme": "system",
-  "cssTheme": "GitHub Theme",
+  "cssTheme": "Willemstad",
   "baseFontSize": 27,
-  "accentColor": "#00c20d",
+  "accentColor": "#0010eb",
   "baseFontSizeAction": true,
   "showRibbon": false,
   "textFontFamily": "Palatino Linotype",
