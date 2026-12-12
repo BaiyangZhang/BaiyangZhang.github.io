@@ -1,9 +1,11 @@
 ---
-
-layout: post title: Calculating States Using Diagrams date: 2025-10-15 author: Baiyang Zhang catalog: true tags:
-
+layout: post 
+title: Calculating States Using Diagrams 
+date: 2025-10-15 
+author: Baiyang Zhang 
+catalog: true 
+tags:
 - kink
-
 ---
 
 ## Introduction

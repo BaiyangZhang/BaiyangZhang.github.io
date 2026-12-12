@@ -1,9 +1,12 @@
 ---
-
-layout: post title: Note on the kink mass correction in 3D Part II subtitle: date: 2024-03-11 author: Baiyang Zhang header-img: img/background1.jpg catalog: true tags:
-
+layout: post 
+title: Note on the kink mass correction in 3D Part II 
+subtitle: 
+date: 2024-03-11 
+author: Baiyang Zhang 
+catalog: true 
+tags:
 - kink description:
-
 ---
 
 - [1. Domain wall in phi-fourth model](#domain-wall-in-phi-fourth-model)

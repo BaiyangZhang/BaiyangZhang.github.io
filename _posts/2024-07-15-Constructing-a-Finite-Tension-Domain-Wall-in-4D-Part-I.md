@@ -1,10 +1,12 @@
 ---
-
-layout: post title: Quantum Domain Wall in 4D Part I date: 2024-07-15 author: Baiyang Zhang catalog: true tags:
-
-- "#domainWall"
+layout: post 
+title: Quantum Domain Wall in 4D Part I 
+date: 2024-07-15 
+author: Baiyang Zhang 
+catalog: true 
+tags:
+- domainWall
 - kink
-
 ---
 
 # Table of Contents

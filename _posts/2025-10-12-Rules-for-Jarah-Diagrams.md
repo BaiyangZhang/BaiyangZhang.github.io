@@ -1,9 +1,11 @@
 ---
-
-layout: post title: Diagrammatic Rules for Jarah Diagrams date: 2025-10-12 author: Baiyang Zhang catalog: true tags:
-
+layout: post 
+title: Diagrammatic Rules for Jarah Diagrams 
+date: 2025-10-12 
+author: Baiyang Zhang 
+catalog: true 
+tags:
 - kink
-
 ---
 
 These rules are currently being used by myself and no one else, it is by no means standard or widely accepted. I find it extremely fun to play with those rules and diagrams.
